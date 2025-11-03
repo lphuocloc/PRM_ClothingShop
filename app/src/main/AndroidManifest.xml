@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    
+    <queries>
+        <package android:name="vn.com.vng.zalopay" />
+        <package android:name="vn.com.vng.zalopay.sb" />
+    </queries>
+    
+    <application
+        android:name=".MyApp"
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.ClothingShop"
+        android:usesCleartextTraffic="true"
+        tools:targetApi="31">
+        <activity
+            android:name=".ui.splash.SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.ClothingShop.NoActionBar">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        
+        <!-- Auth Activities -->
+        <activity
+            android:name=".ui.auth.login.LoginActivity"
+            android:exported="false"
+            android:theme="@style/Theme.ClothingShop" />
+            
+        <activity
+            android:name=".ui.auth.register.RegisterActivity"
+            android:exported="false"
+            android:theme="@style/Theme.ClothingShop" />
+
+        <activity
+            android:name=".ui.auth.forgotpassword.ForgotPasswordActivity"
+            android:exported="false"
+            android:theme="@style/Theme.ClothingShop" />
+            
+        <!-- Customer Activities -->
+        <activity
+            android:name=".ui.customer.main.MainActivity"
+            android:exported="false"
+            android:theme="@style/Theme.ClothingShop" />
+            
+        <activity
+            android:name=".ui.customer.profile.CustomerProfileActivity"
+            android:exported="false"
+            android:theme="@style/Theme.ClothingShop" />
+            
+        <activity
+            android:name=".ui.customer.product.list.ProductListActivity"
+            android:exported="false"
+            android:theme="@style/Theme.ClothingShop" />
+            
+        <activity
+            android:name=".ui.customer.product.detail.ProductDetailActivity"
+            android:exported="false"
+            android:theme="@style/Theme.ClothingShop" />
+            
+        <activity
+            android:name=".ui.customer.product.search.ProductSearchActivity"
+            android:exported="false"
+            android:theme="@style/Theme.ClothingShop" />
+            
+        <activity
+            android:name=".ui.customer.cart.CartActivity"
+            android:exported="false"
+            android:theme="@style/Theme.ClothingShop" />
+            
+        <activity
+            android:name=".ui.customer.checkout.CheckoutActivity"
+            android:exported="false"
+            android:theme="@style/Theme.ClothingShop" />
+            
+        <activity
+            android:name=".ui.customer.payment.ZaloPayActivity"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:theme="@style/Theme.ClothingShop">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="clothingshop" android:host="app" />
+            </intent-filter>
+        </activity>
+        
+        <activity
+            android:name=".ui.customer.payment.PaymentSuccessActivity"
+            android:exported="false"
+            android:theme="@style/Theme.ClothingShop.NoActionBar" />
+            
+        <activity
+            android:name=".payment.zalopay.PaymentResultActivity"
+            android:exported="false"
+            android:theme="@style/Theme.ClothingShop" />
+            
+        <activity
+            android:name=".ui.customer.order.history.CustomerOrderListActivity"
+            android:exported="false"
+            android:theme="@style/Theme.ClothingShop" />
+            
+        <activity
+            android:name=".ui.customer.order.detail.CustomerOrderDetailActivity"
+            android:exported="false"
+            android:theme="@style/Theme.ClothingShop" />
+            
+        <activity
+            android:name=".ui.customer.profile.EditProfileActivity"
+            android:exported="false"
+            android:theme="@style/Theme.ClothingShop" />
+            
+        <activity
+            android:name=".ui.customer.settings.SettingsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.ClothingShop" />
+            
+        <activity
+            android:name=".ui.customer.about.AboutUsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.ClothingShop" />
+            
+        <!-- Employee Activities -->
+        <activity
+            android:name=".ui.employee.main.EmployeeMainActivity"
+            android:exported="false"
+            android:theme="@style/Theme.ClothingShop" />
+            
+        <activity
+            android:name=".ui.employee.order.detail.EmployeeOrderDetailActivity"
+            android:exported="false"
+            android:theme="@style/Theme.ClothingShop" />
+
+        <activity
+            android:name=".ui.employee.order.search.OrderSearchActivity"
+            android:exported="false"
+            android:theme="@style/Theme.ClothingShop" />
+
+        <!-- Admin Activities -->
+        <activity
+            android:name=".ui.admin.main.AdminMainActivity"
+            android:exported="false"
+            android:theme="@style/Theme.ClothingShop" />
+        <activity
+            android:name=".ui.admin.product.list.ProductManagementActivity"
+            android:exported="false"
+            android:theme="@style/Theme.ClothingShop" />
+        <activity
+            android:name=".ui.admin.product.create.CreateProductActivity"
+            android:exported="false"
+            android:theme="@style/Theme.ClothingShop" />
+        <activity
+            android:name=".ui.admin.product.edit.EditProductActivity"
+            android:exported="false"
+            android:theme="@style/Theme.ClothingShop" />
+        <activity
+            android:name=".ui.admin.employee.create.CreateEmployeeActivity"
+            android:exported="false"
+            android:theme="@style/Theme.ClothingShop" />
+        <activity
+            android:name=".ui.admin.employee.edit.EditEmployeeActivity"
+            android:exported="false"
+            android:theme="@style/Theme.ClothingShop" />
+        <activity android:name=".ui.admin.variant.list.VariantManagementActivity" android:exported="false" android:theme="@style/Theme.ClothingShop" />
+        <activity android:name=".ui.admin.variant.create.CreateVariantActivity" android:exported="false" android:theme="@style/Theme.ClothingShop" />
+        <activity android:name=".ui.admin.variant.edit.EditVariantActivity" android:exported="false" android:theme="@style/Theme.ClothingShop" />
+        <activity android:name=".ui.admin.category.list.CategoryManagementActivity" android:exported="false" android:theme="@style/Theme.ClothingShop" />
+        <activity android:name=".ui.admin.category.create.CreateCategoryActivity" android:exported="false" android:theme="@style/Theme.ClothingShop" />
+        <activity android:name=".ui.admin.category.edit.EditCategoryActivity" android:exported="false" android:theme="@style/Theme.ClothingShop" />
+        <activity android:name=".ui.admin.attribute.color.list.ColorManagementActivity" android:exported="false" android:theme="@style/Theme.ClothingShop" />
+        <activity android:name=".ui.admin.attribute.size.list.SizeManagementActivity" android:exported="false" android:theme="@style/Theme.ClothingShop" />
+        <activity android:name=".ui.admin.position.list.PositionManagementActivity" android:exported="false" android:theme="@style/Theme.ClothingShop" />
+        <activity android:name=".ui.admin.employee.list.EmployeeManagementActivity" android:exported="false" android:theme="@style/Theme.ClothingShop" />
+        <activity android:name=".ui.admin.report.order.OrderReportActivity" android:exported="false" android:theme="@style/Theme.ClothingShop" />
+        <activity android:name=".ui.admin.invoice.list.AdminInvoiceListActivity" android:exported="false" android:theme="@style/Theme.ClothingShop" />
+        <activity android:name=".ui.admin.invoice.detail.AdminInvoiceDetailActivity" android:exported="false" android:theme="@style/Theme.ClothingShop" />
+        <activity android:name=".ui.admin.order.list.AdminOrderListActivity" android:exported="false" android:theme="@style/Theme.ClothingShop" />
+        <activity android:name=".ui.admin.order.detail.AdminOrderDetailActivity" android:exported="false" android:theme="@style/Theme.ClothingShop" />
+    </application>
+
+</manifest>

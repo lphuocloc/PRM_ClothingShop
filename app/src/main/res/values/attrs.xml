@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="CustomLoadingView">
+        <attr name="loadingMessage" format="string" />
+        <attr name="showText" format="boolean" />
+    </declare-styleable>
+
+    <declare-styleable name="QuantitySelectionView">
+        <attr name="minQuantity" format="integer" />
+        <attr name="maxQuantity" format="integer" />
+        <attr name="initialQuantity" format="integer" />
+    </declare-styleable>
+
+    <declare-styleable name="RatingView">
+        <attr name="rating" format="float" />
+        <attr name="isEditable" format="boolean" />
+        <attr name="showRatingText" format="boolean" />
+    </declare-styleable>
+</resources> 

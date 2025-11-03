@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#121212</color>
+    <color name="primary_dark">#000000</color>
+    <color name="primary_light">#333333</color>
+    <color name="accent">#000000</color>
+    <color name="text_primary">#000000</color>
+    <color name="text_secondary">#B3373737</color> <!-- 70% white -->
+    <color name="background">#FFFFFF</color>
+    <color name="surface">#000000</color>
+    <color name="error">#CF6679</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="gray">#808080</color>
+    <color name="gray_dark">#555555</color>
+    <color name="light_gray">#CCCCCC</color>
+    <color name="divider">#1FFFFFFF</color> <!-- 12% white -->
+    <color name="pending_color">#FFA000</color><!-- Màu vàng đậm -->
+    <color name="processing_color">#03A9F4</color><!-- Màu xanh da trời -->
+    <color name="shipped_color">#FF9800</color><!-- Màu cam -->
+    <color name="completed_color">#4CAF50</color><!-- Màu xanh lá -->
+    <color name="cancelled_color">#F44336</color><!-- Màu đỏ -->
+    <color name="primary_blue">#1565C0</color>
+</resources>

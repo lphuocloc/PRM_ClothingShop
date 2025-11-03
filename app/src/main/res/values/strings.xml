@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ClothingShop</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="app_slogan">Shop with Style</string>
+    <string name="app_logo">App Logo</string>
+
+    <!-- Auth -->
+    <string name="login">Đăng nhập</string>
+    <string name="register">Đăng ký</string>
+    <string name="email">Email</string>
+    <string name="hintEmail">Nhập email của bạn</string>
+    <string name="password">Mật khẩu</string>
+    <string name="hintPassowd">Nhập mật khẩu</string>
+    <string name="forgot_password">Quên mật khẩu</string>
+    <string name="dont_have_account">Chưa có tài khoản?</string>
+    <string name="already_have_account">Đã có tài khoản?</string>
+    <string name="welcome">Chào mừng trở lại</string>
+    <string name="email_required">Vui lòng nhập email</string>
+    <string name="password_required">Vui lòng nhập mật khẩu</string>
+    <string name="confirm_password">Xác nhận mật khẩu</string>
+    <string name="full_name">Họ và tên</string>
+    <string name="phone">Số điện thoại</string>
+    <string name="address">Địa chỉ</string>
+    <string name="create_account">Tạo tài khoản mới</string>
+    <string name="registration_success">Đăng ký thành công</string>
+    <string name="only_customers_can_register">Chỉ khách hàng mới có thể đăng ký</string>
+    
+    <!-- Forgot Password -->
+    <string name="forgot_password_title">Quên mật khẩu</string>
+    <string name="forgot_password_instruction">Nhập email của bạn để đặt lại mật khẩu</string>
+    <string name="forgot_password_description">Nhập địa chỉ email đã đăng ký của bạn. Chúng tôi sẽ gửi một email với hướng dẫn để đặt lại mật khẩu.</string>
+    <string name="send_reset_email">Gửi email đặt lại mật khẩu</string>
+    <string name="reset_email_sent">Email đặt lại mật khẩu đã được gửi. Vui lòng kiểm tra hộp thư đến của bạn và làm theo hướng dẫn.</string>
+    <string name="reset_password">Đặt lại mật khẩu</string>
+    <string name="reset_password_success">Đặt lại mật khẩu thành công</string>
+    <string name="new_password">Mật khẩu mới</string>
+    <string name="back_to_login">Quay lại đăng nhập</string>
+    
+    <!-- Register Form -->
+    <string name="gender">Giới tính</string>
+    <string name="male">Nam</string>
+    <string name="female">Nữ</string>
+    <string name="other">Khác</string>
+    <string name="add_address">Thêm địa chỉ</string>
+    <string name="update_address">Cập nhật địa chỉ</string>
+    <string name="city">Thành phố</string>
+    <string name="district">Quận/Huyện</string>
+    <string name="ward">Phường/Xã</string>
+    <string name="street">Đường</string>
+    <string name="house_number">Số nhà</string>
+    <string name="house_number_required">Vui lòng nhập số nhà</string>
+    <string name="passwords_not_match">Mật khẩu không khớp</string>
+    <string name="invalid_email">Email không hợp lệ</string>
+    <string name="invalid_phone">Số điện thoại không hợp lệ</string>
+    <string name="fullname_required">Vui lòng nhập họ và tên</string>
+
+    <!-- User Types -->
+    <string name="customer">Khách hàng</string>
+    <string name="employee">Nhân viên</string>
+    <string name="admin">Quản trị viên</string>
+
+    <!-- Navigation -->
+    <string name="home">Trang chủ</string>
+    <string name="profile">Hồ sơ</string>
+    <string name="products">Sản phẩm</string>
+    <string name="categories">Danh mục</string>
+    <string name="cart">Giỏ hàng</string>
+    <string name="orders">Đơn hàng</string>
+    <string name="logout">Đăng xuất</string>
+
+    <!-- Product -->
+    <string name="product_name">Tên sản phẩm</string>
+    <string name="product_description">Mô tả sản phẩm</string>
+    <string name="product_price">Giá</string>
+    <string name="product_category">Danh mục</string>
+    <string name="add_to_cart">Thêm vào giỏ hàng</string>
+    <string name="buy_now">Mua ngay</string>
+    <string name="product_details">Chi tiết sản phẩm</string>
+    <string name="product_variants">Biến thể sản phẩm</string>
+    <string name="variants">Biến thể</string>
+    <string name="color">Màu sắc</string>
+    <string name="size">Kích thước</string>
+    <string name="quantity">Số lượng</string>
+    <string name="total_price">Tổng tiền</string>
+
+    <!-- Cart -->
+    <string name="cart_empty">Giỏ hàng trống</string>
+    <string name="continue_shopping">Tiếp tục mua sắm</string>
+    <string name="checkout">Thanh toán</string>
+    <string name="remove_from_cart">Xóa khỏi giỏ hàng</string>
+    <string name="update_quantity">Cập nhật số lượng</string>
+
+    <!-- Order -->
+    <string name="order_details">Chi tiết đơn hàng</string>
+    <string name="order_id">Mã đơn hàng</string>
+    <string name="order_date">Ngày đặt</string>
+    <string name="order_status">Trạng thái</string>
+    <string name="payment_method">Phương thức thanh toán</string>
+    <string name="shipping_address">Địa chỉ giao hàng</string>
+    <string name="tracking_number">Mã vận đơn</string>
+    <string name="delivery_date">Ngày giao hàng</string>
+    <string name="order_total">Tổng đơn hàng</string>
+    <string name="order_items">Các sản phẩm</string>
+    <string name="cancel_order">Hủy đơn hàng</string>
+    <string name="place_order">Đặt hàng</string>
+
+    <!-- Payment Status -->
+    <string name="payment_status">Trạng thái thanh toán</string>
+    <string name="paid">Đã thanh toán</string>
+    <string name="unpaid">Chưa thanh toán</string>
+
+    <!-- Admin Dashboard -->
+    <string name="dashboard">Tổng quan</string>
+    <string name="sales">Doanh số</string>
+    <string name="inventory">Kho hàng</string>
+    <string name="manage_products">Quản lý sản phẩm</string>
+    <string name="manage_categories">Quản lý danh mục</string>
+    <string name="manage_orders">Quản lý đơn hàng</string>
+    <string name="manage_employees">Quản lý nhân viên</string>
+    <string name="reports">Báo cáo</string>
+    
+    <!-- Common Actions -->
+    <string name="search">Tìm kiếm</string>
+    <string name="filter">Lọc</string>
+    <string name="sort">Sắp xếp</string>
+    <string name="yes">Có</string>
+    <string name="no">Không</string>
+    <string name="confirm">Xác nhận</string>
+    <string name="select">Chọn</string>
+
+    <!-- Thêm các chuỗi mới vào file strings.xml -->
+    <string name="verify_email">Xác nhận Email</string>
+    <string name="verify_personal_info_instruction">Vui lòng nhập thông tin cá nhân của bạn để xác minh danh tính</string>
+    <string name="first_name">Tên</string>
+    <string name="last_name">Họ</string>
+    <string name="phone_number">Số điện thoại</string>
+    <string name="verify_info">Xác nhận thông tin</string>
+    <string name="otp_instruction">Mã xác thực đã được gửi đến email của bạn. Vui lòng nhập mã để tiếp tục.</string>
+    <string name="otp_code">Mã xác thực (OTP)</string>
+    <string name="verify_otp">Xác nhận mã OTP</string>
+    <string name="resend_otp">Gửi lại mã OTP</string>
+    <string name="new_password_instruction">Vui lòng nhập mật khẩu mới của bạn</string>
+    <string name="password_requirements">Mật khẩu phải có ít nhất 8 ký tự, bao gồm chữ hoa, chữ thường, số và ký tự đặc biệt</string>
+    <string name="reset_password_success_message">Mật khẩu của bạn đã được đặt lại thành công. Vui lòng đăng nhập bằng mật khẩu mới.</string>
+    <string name="decrease_quantity">Giảm số lượng</string>
+    <string name="increase_quantity">Tăng số lượng</string>
+    <string name="star_1">Sao 1</string>
+    <string name="star_2">Sao 2</string>
+    <string name="star_3">Sao 3</string>
+    <string name="star_4">Sao 4</string>
+    <string name="star_5">Sao 5</string>
+    <string name="category_image">Hình ảnh danh mục</string>
+    <string name="product_image">Hình ảnh sản phẩm</string>
+
+    <!-- Error Messages -->
+    <string name="error_field_required">Trường này không được để trống</string>
+    <string name="error_invalid_email">Email không hợp lệ</string>
+    
+    <!-- Forgot Password Flow -->
+    <string name="otp_info">Mã xác thực đã được gửi đến email của bạn. Vui lòng nhập mã để tiếp tục.</string>
+    <string name="new_password_info">Vui lòng nhập mật khẩu mới của bạn.</string>
+    <string name="password_reset_success">Đặt lại mật khẩu thành công!</string>
+    <string name="otp_expired">Mã OTP đã hết hạn. Vui lòng yêu cầu mã mới.</string>
+    <string name="otp_incorrect">Mã OTP không chính xác.</string>
+    <string name="password_strength_error">Mật khẩu phải có ít nhất 8 ký tự, bao gồm chữ hoa, chữ thường, số và ký tự đặc biệt.</string>
+    <string name="passwords_do_not_match">Mật khẩu xác nhận không khớp.</string>
+
+    <!-- Common -->
+    <string name="ok">OK</string>
+    <string name="cancel">Hủy</string>
+    <string name="save">Lưu</string>
+    <string name="delete">Xóa</string>
+    <string name="edit">Chỉnh sửa</string>
+    <string name="add">Thêm</string>
+    <string name="error">Lỗi</string>
+    <string name="success">Thành công</string>
+    <string name="loading">Đang tải…</string>
+    <string name="retry">Thử lại</string>
+    <string name="view_all">Xem tất cả</string>
+    <string name="price_not_available">Liên hệ</string>
+    
+    <!-- Authentication -->
+    <string name="login_success">Đăng nhập thành công</string>
+    <string name="login_failed">Đăng nhập thất bại</string>
+    <string name="register_success">Đăng ký thành công</string>
+    <string name="register_failed">Đăng ký thất bại</string>
+    <string name="send_email">Gửi email</string>
+    <string name="enter_otp">Nhập mã OTP</string>
+    <string name="verify">Xác nhận</string>
+    
+    <!-- Main Screen -->
+    <string name="title_home">Trang chủ</string>
+    <string name="title_categories">Danh mục</string>
+    <string name="title_profile">Hồ sơ</string>
+    <string name="welcome_message">Xin chào, khách hàng</string>
+    <string name="featured_products">Sản phẩm nổi bật</string>
+    <string name="search_products">Tìm kiếm sản phẩm…</string>
+    <string name="search_icon">Biểu tượng tìm kiếm</string>
+    <string name="no_products_found">Không tìm thấy sản phẩm</string>
+    <string name="no_categories_found">Không tìm thấy danh mục</string>
+    
+    <!-- Profile -->
+    <string name="edit_profile">Chỉnh sửa hồ sơ</string>
+    <string name="my_orders">Đơn hàng của tôi</string>
+    <string name="settings">Cài đặt</string>
+    <string name="about_us">Về chúng tôi</string>
+    <string name="save_changes">Lưu thay đổi</string>
+    <string name="profile_updated">Cập nhật hồ sơ thành công</string>
+    <string name="profile_update_failed">Cập nhật hồ sơ thất bại</string>
+
+    <!-- New products_in_category string -->
+    <string name="products_in_category">Sản phẩm trong danh mục</string>
+
+    <!-- Gemini API Key -->
+    <string name="gemini_api_key">AIzaSyD4enG5XbPhtJcD1XD2Aq-5f51JY3df9k4</string>
+
+    <!-- New chat string -->
+    <string name="chat">Chat</string>
+    
+    <!-- Payment Success -->
+    <string name="payment_success_title">Thanh toán thành công!</string>
+    <string name="payment_success_message">Đơn hàng của bạn đã được thanh toán thành công và đang được xử lý.</string>
+    <string name="order_success_id">Mã đơn hàng: #%1$s</string>
+    <string name="payment_success_icon">Biểu tượng thanh toán thành công</string>
+    <string name="track_order">Theo dõi đơn hàng</string>
+</resources>
